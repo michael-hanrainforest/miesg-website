@@ -7,7 +7,8 @@ const LeadershipProfile: React.FC = () => {
   const { name } = useParams<{ name: string }>();
   const navigate = useNavigate();
   
-  const member = TEAM_MEMBERS.find(m => m.name === decodeURIComponent(name || ''));
+  const profileName = decodeURIComponent(name || '').replace(/^Professor /, 'Prof. ');
+  const member = TEAM_MEMBERS.find(m => m.name === profileName);
 
   useEffect(() => {
     window.scrollTo(0, 0);

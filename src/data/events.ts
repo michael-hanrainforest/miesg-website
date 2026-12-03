@@ -65,7 +65,7 @@ Welcome remarks by UNIMY/BAC Education and MiESG
 Keynote Address:
 “Our Power, Our Planet: Technology, ESG and the Future of Sustainable Action”
 Speaker: Prof. Lawal Marafa
-Professor, Department of Geography & Resources Management, The Chinese University of Hong Kong
+Prof., Department of Geography & Resources Management, The Chinese University of Hong Kong
 
 ▪️ 2.40 PM – 3.40 PM
 Panel Discussion:

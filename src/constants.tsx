@@ -123,6 +123,13 @@ export const TEAM_MEMBERS: TeamMember[] = [
     imagePosition: "object-[center_20%]"
   },
   {
+    name: "Sean Lim Zi Xuan",
+    role: "Assistant Treasurer",
+    bio: "Sean Lim Zi Xuan serves as Assistant Treasurer of the Malaysia Institute of ESG (MiESG), supporting the Treasurer in the institute’s financial administration. His role contributes to the committee’s responsibility for sound financial management and accountability.",
+    image: "/committee/sean-lim-zi-xuan.jpg",
+    specialty: "Treasury Operations"
+  },
+  {
     name: "Prof. Dr. Lawal M. Marafa",
     role: "International Advisor",
     bio: "Prof. Dr. Lawal M. Marafa is a distinguished international scholar and professor in the Department of Geography and Resource Management at The Chinese University of Hong Kong (CUHK). Serving as the International Advisor for the Malaysia Institute of ESG (MiESG), he brings unparalleled global expertise in sustainable development, ecotourism, and environmental management. Recognizing the critical need for advanced educational frameworks, he also served as the founding Director of the Postgraduate Programme in Sustainable Tourism at CUHK, shaping the next generation of sustainability leaders.\n\nHis extensive research portfolio bridges the essential intersections of environmental protection, climate change resilience, leisure, and natural resource management. Prof. Dr. Marafa provides evidence-based methodologies that guide global policymakers in harmonizing rapid tourism development with long-term ecological conservation. His profound influence extends into prominent international organizations; he serves as a Senior Fellow and Board Member of the World Leisure Academy, and actively contributes to the UN World Committee on Tourism Ethics.\n\nPreviously functioning as a distinguished facilitator for the Clinton Global Initiative, his sustainable tourism advocacy is celebrated worldwide. His prestigious accolades include the “Exemplary Teacher Award” at CUHK and the Royal Belum Inaugural Ecotourism Award in Malaysia, underscoring his enduring academic and practical impact.",

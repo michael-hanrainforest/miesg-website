@@ -125,9 +125,9 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     name: "Sean Lim Zi Xuan",
     role: "Assistant Treasurer",
-    bio: "Sean Lim Zi Xuan serves as Assistant Treasurer of the Malaysia Institute of ESG (MiESG), supporting the Treasurer in the institute’s financial administration. His role contributes to the committee’s responsibility for sound financial management and accountability.",
+    bio: "Sean Lim Zi Xuan serves as Assistant Treasurer of the Malaysia Institute of ESG (MiESG), where he supports budgeting, financial reporting, and recordkeeping. He works with the executive committee to strengthen financial transparency and help the institute manage resources responsibly across its ESG initiatives.\n\nSean also serves as Treasurer of a Klang-based association supporting children with Down syndrome and hyperactivity. As a Training Consultant at Interger Academy, he coordinates training programmes, manages client relationships, and handles HRD Corp documentation. He also serves as Secretary of the Malaysian Institute of Restaurant and Culinary Arts, overseeing administration and day-to-day operations.",
     image: "/committee/sean-lim-zi-xuan.jpg",
-    specialty: "Treasury Operations"
+    specialty: "Financial Governance & Operations"
   },
   {
     name: "Prof. Dr. Lawal M. Marafa",

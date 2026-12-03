@@ -111,7 +111,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: "Frank Kee Soon Chuan",
     role: "Secretary",
     bio: "Frank Kee Soon Chuan is a dedicated administrative and operational professional, serving as the Secretary of the Malaysia Institute of ESG. With an extensive background in organizational excellence, corporate governance, and process optimization, he ensures that the institute functions with the highest degree of structural and operational transparency.\n\nHis role is pivotal in orchestrating seamless coordination across MiESG's varied initiatives, research programs, and stakeholder engagements. Frank meticulously oversees the compliance, documentation, and statutory requirements of the institute, ensuring that its internal operations reflect the very same rigorous governance and accountability standards that MiESG advocates for in the wider business community.\n\nBy facilitating clear communication channels between the executive committee, members, and external partners, Frank strengthens the institute's collaborative capacity. His unwavering commitment to operational excellence provides a stable, resilient foundation upon which MiESG can confidently build and expand its national and international sustainability agendas.",
-    image: "/committee/frank-kee-soon-chuan.png",
+    image: "/committee/frank-kee-soon-chuan-portrait.png",
     specialty: "Governance Operations"
   },
   {

@@ -118,7 +118,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: "Michael Ong Hwee Yang",
     role: "Assistant Secretary",
     bio: "Michael Ong Hwee Yang is an accomplished management and technology professional serving as the Assistant Secretary of the Malaysia Institute of ESG (MiESG). With a highly specialized focus on the tourism sector, he concurrently serves as the General Manager at Han Rainforest Sdn Bhd—a close strategic partner to MiESG—as well as the IT Manager at Han Travel Sdn Bhd.\n\nCombining his extensive knowledge of the local tourism industry with strong technological acumen, Michael is instrumental in driving practical, sustainable tourism models. At Han Rainforest, his operational leadership ensures that ecological conservation and responsible travel practices remain core to the business, directly aligning with MiESG's overarching mission to harmonize industry operations with robust environmental protection.\n\nIn his capacity as Assistant Secretary, Michael leverages his unique dual expertise in hospitality management and Information Technology to streamline MiESG's technical operations, optimize digital outreach, and support comprehensive governance frameworks. His deep understanding of the travel sector allows him to effectively design and advocate for ESG initiatives that are highly scalable within corporate tourism, ensuring the industry innovates while safeguarding the natural and cultural assets of the region.",
-    image: "/committee/michael-ong-hwee-yang.png",
+    image: "/committee/michael-ong-hwee-yang-portrait.jpg",
     specialty: "Sustainable Tourism & IT",
     imagePosition: "object-[center_20%]"
   },

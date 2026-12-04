@@ -68,7 +68,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: "Deputy President",
     bio: "Prof. Dato’ Dr. Nor Aieni Mokhtar is a highly distinguished authority in Ocean Engineering, Maritime Policy, and Ocean Governance. Serving as the Deputy President of MiESG, she brings an unparalleled depth of academic and leadership experience, having previously served as the Vice-Chancellor of Universiti Malaysia Terengganu (UMT) and the Director of the National Oceanography Directorate.\n\nHer illustrious career is defined by her unwavering commitment to coastal protection, marine conservation, and climate resilience frameworks. She has spearheaded numerous high-impact national and international collaborations aimed at integrating sustainable environmental, social, and governance (ESG) practices into maritime and ocean-based industries. Her work ensures that the Blue Economy remains ecologically viable and socially equitable.\n\nA respected voice in global maritime policy discourse, Prof. Dato’ Dr. Nor Aieni continuously champions science-based sustainability frameworks. At MiESG, she leverages her vast institutional knowledge to drive impactful environmental research, shaping policies that safeguard critical marine ecosystems while fostering resilient, future-ready coastal communities across the region.",
     image: "/committee/nor-aieni-mokhtar.jpg",
-    specialty: "Maritime Policy & Ocean Engineering"
+    specialty: "Science Policy & Sustainability"
   },
   {
     name: "Prof. Dr. Vikneswaran Nair",

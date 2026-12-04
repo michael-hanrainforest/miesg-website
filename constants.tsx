@@ -68,7 +68,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: "Deputy President",
     bio: "Distinguished authority in Ocean Engineering and Maritime Policy. Former Vice-Chancellor of UMT and Director of the National Oceanography Directorate, she is a recognized expert in coastal protection and climate resilience.",
     image: "https://img.astroawani.com/2021-02/61613378611_TBNorAieniMokhtar.jpg",
-    specialty: "Maritime Policy & Ocean Engineering"
+    specialty: "Science Policy & Sustainability"
   },
   {
     name: "Prof. Dr. Vikneswaran Nair",
